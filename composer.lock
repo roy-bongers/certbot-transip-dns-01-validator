@@ -6354,16 +6354,16 @@
         },
         {
             "name": "symfony/phpunit-bridge",
-            "version": "v8.2.0",
+            "version": "v8.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/phpunit-bridge.git",
-                "reference": "f688991d2c450c6f5ba2fa1d156f6db2ded11ce0"
+                "reference": "f8bbe317938491822a03b3939b677b9a31d4ced7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/phpunit-bridge/zipball/f688991d2c450c6f5ba2fa1d156f6db2ded11ce0",
-                "reference": "f688991d2c450c6f5ba2fa1d156f6db2ded11ce0",
+                "url": "https://api.github.com/repos/symfony/phpunit-bridge/zipball/f8bbe317938491822a03b3939b677b9a31d4ced7",
+                "reference": "f8bbe317938491822a03b3939b677b9a31d4ced7",
                 "shasum": ""
             },
             "require": {
@@ -6417,7 +6417,7 @@
                 "testing"
             ],
             "support": {
-                "source": "https://github.com/symfony/phpunit-bridge/tree/v8.2.0"
+                "source": "https://github.com/symfony/phpunit-bridge/tree/v8.2.1"
             },
             "funding": [
                 {
@@ -6437,7 +6437,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-16T12:56:42+00:00"
+            "time": "2026-12-04T20:12:42+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
